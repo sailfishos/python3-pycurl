@@ -1,5 +1,5 @@
 Name:           python3-pycurl
-Version:        7.43.0.5
+Version:        7.45.7
 Release:        1
 Summary:        A Python interface to libcurl
 License:        LGPLv2+ or MIT
@@ -59,19 +59,16 @@ CFLAGS="%{optflags}" %{__python3} ./setup.py install -O1 --skip-build --root %{b
 rm -rf %{buildroot}%{_datadir}/doc/pycurl
 
 %files
-%defattr(-,root,root,-)
 %license COPYING-LGPL COPYING-MIT
 %{python3_sitearch}/curl/
 %{python3_sitearch}/pycurl.*.so
 %{python3_sitearch}/pycurl-*.egg-info
 
 %files docs
-%defattr(-,root,root,-)
 %doc ChangeLog README.rst examples doc
 %{python3_sitearch}/curl/
 %{python3_sitearch}/pycurl.*.so
 %{python3_sitearch}/pycurl-*.egg-info
 
 %files tests
-%defattr(-,root,root,-)
 %doc tests
